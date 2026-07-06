@@ -1,0 +1,35 @@
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th,td{
+    border:1px solid #ddd;
+    padding:10px;
+}
+
+th{
+    background:#1976d2;
+    color:white;
+}
+
+.hot{
+    background:#ffd4d4;
+}
+
+button{
+    margin-bottom:15px;
+    padding:8px 15px;
+}
+
+@media(max-width:600px){
+
+table{
+    font-size:12px;
+}
+
+th,td{
+    padding:6px;
+}
+
+}
